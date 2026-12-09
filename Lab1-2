@@ -1,0 +1,87 @@
+                                                         Program 1:
+Title of program: Installation, Configuration & Customisation of Linux, Introduction to GCC Compiler, Time Stamping and Automating Execution Using Makefile.
+
+1. Installation, Configuration & Customisation of Linux
+Linux is an open-source operating system. It is widely used for programming, software development and server management.
+Step 1: Update the package list
+To update the package list, execute the following command:
+sudo apt update
+Step 2: Upgrade the installed packages
+To upgrade the existing packages, execute:
+sudo apt upgrade
+Step 3: Install essential development tools
+Execute the following command:
+sudo apt install build-essential
+It installs essential tools like GCC, G++ and Make.
+Step 4: Verify Linux installation
+Execute:
+uname -a
+It displays information about the Linux operating system.
+2. Introduction to GCC Compiler
+GCC stands for GNU Compiler Collection. It is used to compile C and C++ programs into executable files.
+1. Check GCC version
+Command:
+gcc --version
+It displays the installed GCC compiler version.
+Simple C Program:
+
+#include <stdio.h>
+
+int main() {
+    printf("Hello World");
+    return 0;
+}
+Compilation:
+gcc hello.c -o hello
+Execution:
+./hello
+
+3. Time Stamping
+Time stamping is used to display the date and time associated with files and directories.
+1. Display current date and time
+Command:
+date
+It displays the current system date and time.
+2. Display file details with time
+Command:
+ls -l
+It displays file details, including modification date and time.
+3. Display detailed timestamp of a file
+Command:
+stat hello.c
+It displays detailed information about the file, including:
+Access time
+Modify time
+Change time
+File size
+Permissions
+4. Update file timestamp
+Command:
+touch hello.c
+It updates the access and modification timestamps of the file. If the file does not exist, it creates an empty file.
+4.	Automating Execution Using Makefile
+
+Create hello.c
+#include <stdio.h>
+
+int main() {
+    printf("Hello from Makefile\n");
+    return 0;
+}
+Create Makefile
+all:
+	gcc hello.c -o hello
+
+run:
+	./hello
+
+clean:
+	rm -f hello
+
+Commands:
+Compile:
+make
+Run:
+make run
+Clean:
+make clean
